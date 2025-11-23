@@ -1,11 +1,21 @@
-<div align="center">
+# QuickText Extension Setup
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## 1. Build the Extension
+Since this project uses TypeScript and React, you must build it before loading it into Chrome.
 
-  <h1>Built with AI Studio</h2>
+1.  Ensure you have `content.js` generated from `content.ts`. (If you are manually copying files, you can strip the type annotations from `content.ts` and save it as `content.js`).
+2.  Ensure your React app is built. The `index.html` should point to your bundled JavaScript.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 2. Load into Chrome
+1.  Open Chrome and navigate to `chrome://extensions`.
+2.  Toggle **Developer mode** in the top right corner.
+3.  Click **Load unpacked** in the top left.
+4.  Select the root folder of this project (where `manifest.json` is located).
+5.  The extension is now active!
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## 3. Testing
+1.  Click the QuickText icon in your toolbar.
+2.  Enter a shortcut (e.g., `;test`) and expansion (e.g., `Hello World`).
+3.  Click Save.
+4.  Open a new tab or refresh a page.
+5.  Type `;test` into any input field. It should automatically expand.

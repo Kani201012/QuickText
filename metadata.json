@@ -1,0 +1,5 @@
+{
+  "name": "QuickText Extension",
+  "description": "A Chrome Extension to manage and expand text shortcuts automatically.",
+  "requestFramePermissions": []
+}
